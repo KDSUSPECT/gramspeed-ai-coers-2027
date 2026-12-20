@@ -1,0 +1,75 @@
+[
+  {
+    "video": "rural_daylight.mp4",
+    "condition": "daylight",
+    "detector_backend": "opencv_fallback",
+    "audit_backend": "Offline IRC Rule-Engine",
+    "total_frames": 90,
+    "analyzed_frames": 45,
+    "throughput_fps": 302.3,
+    "avg_speed_risk": 8.7,
+    "max_speed_risk": 15.1,
+    "min_recommended_speed_kmph": 75,
+    "flagged_audits": 0,
+    "low_confidence_pct": 0.0,
+    "failure_flags_breakdown": {},
+    "outputs": {
+      "audited_video": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/daylight/rural_daylight_audited.mp4",
+      "peak_preview_png": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/daylight/rural_daylight_peak_risk_frame.png",
+      "pwd_action_sheet_csv": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/daylight/rural_daylight_pwd_action_sheet.csv",
+      "risk_map_html": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/daylight/rural_daylight_risk_map.html",
+      "telemetry_csv": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/daylight/rural_daylight_telemetry.csv"
+    }
+  },
+  {
+    "video": "rural_night_glare.mp4",
+    "condition": "night_glare",
+    "detector_backend": "opencv_fallback",
+    "audit_backend": "Offline IRC Rule-Engine",
+    "total_frames": 90,
+    "analyzed_frames": 45,
+    "throughput_fps": 281.1,
+    "avg_speed_risk": 56.0,
+    "max_speed_risk": 68.8,
+    "min_recommended_speed_kmph": 45,
+    "flagged_audits": 3,
+    "low_confidence_pct": 82.2,
+    "failure_flags_breakdown": {
+      "rain_or_motion_blur_degradation": 20,
+      "absent_or_faded_lane_markings": 21,
+      "high_beam_glare_washout": 18
+    },
+    "outputs": {
+      "audited_video": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/night_glare/rural_night_glare_audited.mp4",
+      "peak_preview_png": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/night_glare/rural_night_glare_peak_risk_frame.png",
+      "pwd_action_sheet_csv": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/night_glare/rural_night_glare_pwd_action_sheet.csv",
+      "risk_map_html": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/night_glare/rural_night_glare_risk_map.html",
+      "telemetry_csv": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/night_glare/rural_night_glare_telemetry.csv"
+    }
+  },
+  {
+    "video": "rural_rain_wet.mp4",
+    "condition": "rain_wet",
+    "detector_backend": "opencv_fallback",
+    "audit_backend": "Offline IRC Rule-Engine",
+    "total_frames": 90,
+    "analyzed_frames": 45,
+    "throughput_fps": 257.8,
+    "avg_speed_risk": 40.0,
+    "max_speed_risk": 40.3,
+    "min_recommended_speed_kmph": 60,
+    "flagged_audits": 0,
+    "low_confidence_pct": 100.0,
+    "failure_flags_breakdown": {
+      "rain_or_motion_blur_degradation": 45,
+      "absent_or_faded_lane_markings": 45
+    },
+    "outputs": {
+      "audited_video": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/rain_wet/rural_rain_wet_audited.mp4",
+      "peak_preview_png": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/rain_wet/rural_rain_wet_peak_risk_frame.png",
+      "pwd_action_sheet_csv": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/rain_wet/rural_rain_wet_pwd_action_sheet.csv",
+      "risk_map_html": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/rain_wet/rural_rain_wet_risk_map.html",
+      "telemetry_csv": "/working_dir/c_b11aad5af0c2f42a/artifacts/file_generation/ttl=63d/intermediate/gramspeed_ai_poc/outputs/benchmark/rain_wet/rural_rain_wet_telemetry.csv"
+    }
+  }
+]

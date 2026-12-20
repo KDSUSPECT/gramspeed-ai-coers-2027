@@ -1,0 +1,4 @@
+Condition,Throughput_FPS,Avg_Risk_0_100,Peak_Risk_0_100,Min_Safe_Speed_kmph,Flagged_Audits,Low_Confidence_Pct,Top_Failure_Modes
+daylight,302.3,8.7,15.1,75,0,0.0,None
+night_glare,281.1,56.0,68.8,45,3,82.2,"rain_or_motion_blur_degradation, absent_or_faded_lane_markings, high_beam_glare_washout"
+rain_wet,257.8,40.0,40.3,60,0,100.0,"rain_or_motion_blur_degradation, absent_or_faded_lane_markings"

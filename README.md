@@ -70,10 +70,15 @@ Measured on the bundled 3-condition stress-test suite (CPU-only OpenCV fallback 
 2. **Severe Oncoming High-Beam Glare (Night):** When glare saturates >4.5% of the mid-horizon band, lane markings and dark-clothed roadside VRUs behind the glare cone cannot be resolved; the system explicitly raises `high_beam_glare_washout` and lowers confidence to `LOW_VISIBILITY_WARNING`.
 3. **Heavy Rain & Wiper Blur:** When Laplacian sharpness drops below 45, surface anomaly and lane-edge detection degrade severely (100% low-confidence rate); the system recommends conservative speed reduction and flags the stretch for dry-weather re-audit.
 
-## 7. Demo and Pitch Links
-- **2-Minute Demo Video (Google Drive):** `[Paste Public Google Drive Link Here]`
-- **Pitch Deck PDF/PPT (Google Drive):** `[Paste Public Google Drive Link Here]`
+##7. Demo and Pitch Links
 
-## 8. Team
-- `[Member 1 Name]` — `[Role, e.g., Computer Vision & Street View Pipeline]`
-- `[Member 2 Name]` — `[Role, e.g., Multimodal AI, IRC Standards & Benchmarking]`
+* 2-Minute Demo Video (Google Drive): <https://drive.google.com/file/d/1Ku_TX5Mab9FUsT-YA3TWAm_YwY0DUppz/view?usp=sharing>
+* Pitch Deck PDF/PPT (Google Drive): <https://docs.google.com/presentation/d/1DXG4bHpvvbTYGltI_X4hn_tS-6_PeX_J/edit?usp=sharing&ouid=114873594196816770586&rtpof=true&sd=true>
+
+##8. Team
+
+**Team Prana Pioneers**, SRM Easwari College, Chennai
+
+* Sushaanth M: Computer Vision & Street View Pipeline
+* Bharatwaj V: Multimodal AI, IRC Standards & Benchmarking
+* Yogeshwaran S: Dashboard, Pitch Deck & Documentation

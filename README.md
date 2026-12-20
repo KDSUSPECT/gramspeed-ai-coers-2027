@@ -65,17 +65,19 @@ Measured on the bundled 3-condition stress-test suite (CPU-only OpenCV fallback 
 | **Night + Oncoming Glare** | 281.1 | 56.0 | 68.8 | 45 km/h | 3 | 82.2% | `high_beam_glare_washout`, `absent_or_faded_lane_markings`, `rain_or_motion_blur_degradation` |
 | **Rain + Wet Road** | 257.8 | 40.0 | 40.3 | 60 km/h | 0 | 100.0% | `rain_or_motion_blur_degradation`, `absent_or_faded_lane_markings` |
 
+Raw results: `benchmark_table.csv` and `benchmark_summary.json` (in this repo's root).
+
 ### Where the System Fails (Reported Honestly)
 1. **Street View Freshness & Coverage:** Google Street View captures are daytime-only and may be months old; newly formed monsoon potholes or night-time headlight glare require the smartphone dashcam video mode for live verification.
 2. **Severe Oncoming High-Beam Glare (Night):** When glare saturates >4.5% of the mid-horizon band, lane markings and dark-clothed roadside VRUs behind the glare cone cannot be resolved; the system explicitly raises `high_beam_glare_washout` and lowers confidence to `LOW_VISIBILITY_WARNING`.
 3. **Heavy Rain & Wiper Blur:** When Laplacian sharpness drops below 45, surface anomaly and lane-edge detection degrade severely (100% low-confidence rate); the system recommends conservative speed reduction and flags the stretch for dry-weather re-audit.
 
-##7. Demo and Pitch Links
+## 7. Demo and Pitch Links
 
 * 2-Minute Demo Video (Google Drive): <https://drive.google.com/file/d/1Ku_TX5Mab9FUsT-YA3TWAm_YwY0DUppz/view?usp=sharing>
 * Pitch Deck PDF/PPT (Google Drive): <https://docs.google.com/presentation/d/1DXG4bHpvvbTYGltI_X4hn_tS-6_PeX_J/edit?usp=sharing&ouid=114873594196816770586&rtpof=true&sd=true>
 
-##8. Team
+## 8. Team
 
 **Team Prana Pioneers**, SRM Easwari College, Chennai
 
